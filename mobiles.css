@@ -1,0 +1,41 @@
+
+.html{
+  scroll-behavior: smooth;
+}
+
+
+.bg-gray,.btn-gray{
+  background-color: lightgray;
+}
+
+.image{
+  background-image: url("https://images.pexels.com/photos/360438/pexels-photo-360438.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+}
+
+.overlay{
+  background-color: rgba(0,0,0,0.5);
+  height: 100%;
+}
+
+.f-wid{
+  width: 500px;
+}
+
+.im-age{
+  background-image: url("https://images.pexels.com/photos/360438/pexels-photo-360438.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+@media (max-width: 576px){
+  .f-wid{
+    width: 300px;
+  }
+  .mob{
+    width: 400px;
+  }
+
+}
